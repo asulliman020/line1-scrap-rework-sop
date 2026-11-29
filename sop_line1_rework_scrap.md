@@ -1,6 +1,6 @@
 # SOP: Logging Line 1 Rework vs. Scrap
 
-**<ins>Version</ins>:** 1.1\
+**<ins>Version</ins>:** 1.2\
 **<ins>Document ID</ins>:**  SOP-QA-L1-014\
 **<ins>Applies to</ins>:** Line 1\
 **<ins>Owner</ins>:** QA Lead | Review Cycle: Every 6 Months\
@@ -13,6 +13,10 @@ Keep fixable rework separate from permanent scrap on Line 1 so daily scrap repor
 
 ## When to use it
 Whenever a part on Line 1 fails dimensional or surface inspection.
+
+## Safety First
+- Wear standard shop-floor PPE (safety glasses and cut-resistant gloves where required around formed edges and bins)
+- keep hands clear of moving press/diverter equipment.
 
 ## Steps for Line 1 QA Technicians
 1.	Check each part coming off Line 1 using the standard gauge checklist (WI-QA-102).
